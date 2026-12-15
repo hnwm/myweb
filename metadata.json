@@ -1,0 +1,6 @@
+{
+  "name": "i'm a coder",
+  "description": "منصة i'm a coder التعليمية لإدارة الكورسات والطلبة والحضور والانصراف والاشتراكات والامتحانات وبوابة أولياء الأمور",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
